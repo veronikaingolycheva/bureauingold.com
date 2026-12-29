@@ -7,6 +7,14 @@
    ════════════════════════════════════════════════════════════════ */
 
 @font-face {
+  font-family: "Pinyon Script";
+  src: url("pinyon-script-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "EB Garamond";
   font-style: normal;
   font-weight: 400;
@@ -124,6 +132,27 @@ a { color: inherit; }
   font-size: var(--t-display-sm);
   line-height: 1.14;
 }
+
+/* Одно слово в заголовке: каллиграфия поверх серифа. Не больше
+   одного на строку, цифры и основной текст этим шрифтом не набираются. */
+.script {
+  font-family: "Pinyon Script", var(--serif);
+  font-size: 1.36em;
+  line-height: .8;
+  letter-spacing: 0;
+  padding-right: .06em;
+}
+
+/* Первый экран: верхние выносные каллиграфии не задевают строку выше */
+.hero__line.display { line-height: 1.24; }
+
+@media (min-width: 48rem) {
+  .hero__line.display { line-height: 1.12; }
+  .keep { white-space: nowrap; }
+}
+
+/* Хвост строчной p уходит влево и задевает предыдущее слово */
+.script--p { padding-left: .14em; }
 
 .lede {
   max-width: var(--measure);
