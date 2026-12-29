@@ -505,6 +505,9 @@ a { color: inherit; }
    Цифры набраны серифом и крупно: в кейсе они и есть содержание,
    всё остальное — объяснение, почему им можно верить.          */
 
+/* Второй и следующие кейсы: только воздух, линию даёт .case__close */
+.case + .case { margin-top: clamp(5rem, 10vw, 8.5rem); }
+
 .case__meta {
   margin: clamp(1.4rem, 3vw, 2rem) 0 0;
   font-size: var(--t-eyebrow);

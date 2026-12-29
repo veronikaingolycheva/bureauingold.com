@@ -36,22 +36,39 @@ Engagements are scoped individually. Fees on request.
 
 ### Building a channel the store had never worked
 
-Food service franchise, United States — catering. July 2026 — ongoing.
+Food service franchise, United States — catering · July 2026 — ongoing.
 
-Two years of order history showed the same pattern every month. The store competed hard in the channels it already served and had never touched the one beside it. Thirteen school addresses in the file had produced $180 in two years. There was no list, no pricing, and no contacts — not from the current operator, and not from the previous ownership.
+Two years of order history showed the same pattern every month: the store competed hard in the channels it already served and had never touched the one beside it. Schools had brought in $180 in two years, with no list, no pricing and no contacts behind them.
 
-We built the segment from nothing: cold email, one segment at a time, with the offer rebuilt for each.
+We built the segment from nothing by cold email, one segment at a time, with the offer rebuilt for each. The first order came eleven days after the first email. Five months later, clients come back on their own and recommend the store to others.
 
 | Figure | What it is |
 |---|---|
-| 11 days | from first email to the first signed vendor account |
-| $1,055 | single order — the largest in the store's two-year record, in any channel |
-| 8% | reply rate across 165 cold emails in six weeks |
-| $180 | what the same segment had produced in the two years before |
-
-A further $12,000 in catering is under negotiation. It is listed separately because it is pipeline, not result.
+| 11× | school sales in five months, against the previous two years |
+| 0 to 9 | organisations became clients |
+| 12% | of the organisations we wrote to replied |
+| $1,331 | paid by one client for a single order |
 
 Most local businesses compete in the channels they already serve. The work was in the one this store had never opened.
+
+### A company planned before it was registered
+
+Home services company, Finland · 2026.
+
+The clients, a partnership, came to us before the company existed. We spent two weeks on research and forecasting: the current state of the market, where it was heading, and what each direction would mean for the business. That work became three versions of the business plan.
+
+One was ruled out early. The partners took the other two away, did their own research, negotiated between themselves, and chose the direction they wanted to build. The decision was theirs, made with the figures in front of them.
+
+The services and the prices were set inside that plan. For registration we referred them to a specialist, who chose the correct industry classification and set the company up properly. The website came last, built on decisions that had already been made.
+
+| Figure | What it is |
+|---|---|
+| 3 | versions of the business plan, one chosen by the partners |
+| 2 weeks | of research, forecasting and planning |
+| 6 | services, defined and priced before the company was registered |
+| 4 | languages on the website, each with its own pages |
+
+By the time the company was registered, it already knew what it sold, to whom, and at what price.
 
 ---
 
